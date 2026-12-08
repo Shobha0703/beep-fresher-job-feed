@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find fresher-friendly job opportunities.">
+    <title>FreshStart - Fresher Job Search</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">FreshStart<span>.</span></a>
+            <span class="header-label">Your career starts here</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">YOUR NEXT OPPORTUNITY</p>
+            <h1>Find your first <span>big opportunity.</span></h1>
+            <p class="hero-description">
+                Explore fresher-friendly jobs and take the first step
+                towards your career.
+            </p>
+        </section>
+
+        <section class="search-section">
+            <div class="search-box">
+                <label for="searchInput">Search jobs</label>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="e.g. Frontend Developer, Analyst..."
+                >
+            </div>
+
+            <div class="filter-box">
+                <label for="cityFilter">Filter by city</label>
+                <select id="cityFilter">
+                    <option value="">All cities</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="results-header">
+                <h2>Latest fresher opportunities</h2>
+                <p id="resultCount">Loading jobs...</p>
+            </div>
+
+            <div id="jobsContainer" class="jobs-grid">
+                <p>Loading job opportunities...</p>
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                No jobs found. Try another search or city.
+            </p>
+
+            <p id="errorMessage" class="error-message" hidden>
+                Unable to load jobs. Please refresh the page.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>FreshStart. Built for your next career opportunity.</p>
+    </footer>
+
+</body>
+</html>
